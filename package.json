@@ -1,6 +1,6 @@
 {
   "name": "xangi-avatar",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Browser-based realtime voice avatar for xangi",
   "type": "module",
   "private": true,

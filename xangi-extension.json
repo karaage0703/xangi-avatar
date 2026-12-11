@@ -2,8 +2,9 @@
   "schemaVersion": 2,
   "id": "xangi-avatar",
   "displayName": "xangi-avatar",
+  "icon": "assets/icon.svg",
   "description": "音声会話・画面共有・OBS用のAvatarを起動します。",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "entrypoint": "scripts/xangi-extension",
   "runtime": {
     "kind": "managed-http"
