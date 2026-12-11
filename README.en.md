@@ -4,6 +4,10 @@
 
 A browser-based 2D avatar for voice and text conversations with xangi, including continuous conversation with a shared screen and OBS streaming.
 
+<p>
+  <img src="docs/images/xangi-avatar-cover.png" width="640" alt="Illustration of a blue robot avatar in a voice conversation">
+</p>
+
 The public xangi-pets robot is the default avatar: blue for the assistant, green for the English coach, and orange for the game partner. No image configuration is required. Users can duplicate a built-in preset or their own character and freely configure an existing xangi agent, images, STT, and TTS. Names, roles, instructions, workspace, and AI settings are managed by the agent in xangi. User-specific avatar images live in each xangi workspace.
 
 ## Features
